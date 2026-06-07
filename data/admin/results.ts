@@ -1,0 +1,66 @@
+import type { AdminResult } from "@/types/admin";
+
+export const adminResults: AdminResult[] = [
+  {
+    id: "res-001",
+    studentName: "Alex Chen",
+    studentId: "stu-001",
+    testTitle: "Academic Reading Mock Test 1",
+    module: "reading",
+    score: 32,
+    bandScore: 7.5,
+    timeSpent: "47m 27s",
+    completedAt: "2026-05-29T08:15:00Z",
+  },
+  {
+    id: "res-002",
+    studentName: "Sunita Gurung",
+    studentId: "stu-002",
+    testTitle: "Listening Mock Test 3",
+    module: "listening",
+    score: 35,
+    bandScore: 7.5,
+    timeSpent: "28m 12s",
+    completedAt: "2026-05-28T16:00:00Z",
+  },
+  {
+    id: "res-003",
+    studentName: "Rohan Karki",
+    studentId: "stu-003",
+    testTitle: "Writing Task 1 & 2",
+    module: "writing",
+    score: 0,
+    bandScore: 7.0,
+    timeSpent: "58m 05s",
+    completedAt: "2026-05-28T14:20:00Z",
+  },
+  {
+    id: "res-004",
+    studentName: "Anita Thapa",
+    studentId: "stu-004",
+    testTitle: "Academic Reading Mock Test 2",
+    module: "reading",
+    score: 28,
+    bandScore: 6.5,
+    timeSpent: "52m 40s",
+    completedAt: "2026-05-27T10:30:00Z",
+  },
+  {
+    id: "res-005",
+    studentName: "Maya Shrestha",
+    studentId: "stu-006",
+    testTitle: "Listening Mock Test 1",
+    module: "listening",
+    score: 30,
+    bandScore: 6.5,
+    timeSpent: "29m 55s",
+    completedAt: "2026-05-27T11:30:00Z",
+  },
+];
+
+export const analyticsSummary = {
+  readingAccuracy: 72,
+  listeningPerformance: 68,
+  avgTimePerQuestion: "1m 24s",
+  totalSubmissions: 15620,
+};
